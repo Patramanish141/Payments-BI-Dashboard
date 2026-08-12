@@ -1,0 +1,11 @@
+merchant_category,total_txns,flagged_fraud_txns,fraud_rate_pct
+Transport,20105,43,0.214
+Education,7598,16,0.211
+Shopping,29872,62,0.208
+Other,24828,50,0.201
+Entertainment,20103,40,0.199
+Food,37464,73,0.195
+Fuel,25063,48,0.192
+Grocery,49966,94,0.188
+Healthcare,12663,21,0.166
+Utilities,22338,33,0.148

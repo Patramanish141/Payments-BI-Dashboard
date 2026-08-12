@@ -1,0 +1,5 @@
+transaction_type,total_txns,pct_of_total,total_value_inr
+P2P,112445,44.98,147154648
+P2M,87660,35.06,115717567
+Bill Payment,37368,14.95,48895743
+Recharge,12527,5.01,16171051

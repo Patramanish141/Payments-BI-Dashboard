@@ -1,0 +1,3 @@
+day_type,total_txns,avg_ticket_size,success_rate_pct
+Weekday,178663,1312.52,95.11
+Weekend,71337,1309.85,94.91

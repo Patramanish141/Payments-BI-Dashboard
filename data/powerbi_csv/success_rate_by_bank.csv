@@ -1,0 +1,9 @@
+sender_bank,total_txns,successful_txns,success_rate_pct
+Yes Bank,24860,23591,94.9
+ICICI,29769,28270,94.96
+Kotak,20032,19034,95.02
+Axis,25042,23803,95.05
+IndusInd,25173,23926,95.05
+SBI,62693,59598,95.06
+PNB,24946,23725,95.11
+HDFC,37485,35677,95.18
